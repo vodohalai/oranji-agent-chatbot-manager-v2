@@ -1,0 +1,18 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "oranji-agent-chatbot-manager-v2",
+	"main": "worker/index.ts",
+	"compatibility_date": "2025-04-24",
+	"compatibility_flags": ["nodejs_compat"],
+	"assets": {
+		"not_found_handling": "single-page-application",
+		"run_worker_first": ["/api/*", "!/api/docs/*"]
+	},
+	"observability": {
+		"enabled": true
+	},
+	"vars": {
+		"CF_AI_BASE_URL": "https://gateway.ai.cloudflare.com/v1/6757cbcd82264a12f9904bc741aacb44/default/compat",
+		"CF_AI_API_KEY": "AIzaSyDizkO9rMz7nD_5wM4M2XWlamxoLECtHAg"
+	}
+}
